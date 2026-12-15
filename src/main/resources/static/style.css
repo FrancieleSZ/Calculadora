@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #000000;
+}
+
+.calculadora{
+    width: 500px;
+    height: 650px;
+    background-color: #201e20;
+    margin: 50px auto;
+    margin-top: 50px;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0px 0px 25px #ffffff;
+    
+}
+
+.visor{
+    width: 90%;
+    height: 80px;
+    background-color: #ffffff;
+    margin: 0 auto;
+    margin-top: 10px;
+    border-radius: 10px;
+    text-align: right;
+    padding: 10px;
+}
+
+.visor span{
+    display: block;
+    font-size: 30px;
+    color: #000000;
+}
+
+.botoes{
+    width: 90%;
+    height: 500px;
+    background-color: #131113;
+    margin: 0 auto;
+    margin-top: 25px;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px #ffffff;
+
+    display:grid;
+    grid-template-columns: repeat(4, 90px);
+    grid-template-rows: repeat(5, 90px);
+
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.botoes button{
+    width: 80px;
+    height: 80px;
+    background-color: #1c191c;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 30px;
+    color: #fefefe;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    margin-left: 6px;
+    margin-right: 15px;
+    border: 2px solid #ffffff;
+    transition: all 0.25s ease;
+}
+
+.botoes button:hover{
+    background-color: #a198a0;
+    color: #ffffff;
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px #000000;
+}
+
+.botoes button:active{
+    background-color: #ffffff;
+    color: #000000;
+    transform: scale(0.9);
+    box-shadow: 0px 0px 10px #000000;
+}
